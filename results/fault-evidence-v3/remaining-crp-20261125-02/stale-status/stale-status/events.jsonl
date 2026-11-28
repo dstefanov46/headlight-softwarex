@@ -1,0 +1,14 @@
+{"timestamp": 1795645513.0322673, "event": "mutation", "resource": "statefulset", "name": "actions-handler", "pointer": "/spec/replicas"}
+{"timestamp": 1795645515.3023763, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 0, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": []}
+{"timestamp": 1795645516.0720048, "event": "writers-isolated", "ai_components": 1}
+{"timestamp": 1795645517.6244292, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795645694.6360724, "event": "baseline-verified", "available": 10, "placements": [5, 5]}
+{"timestamp": 1795645694.8574607, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795645703.3991678, "event": "synthetic-optimistic-status", "verified": true, "persisted_until_verification": false, "confound": "single optimistic status write, not a natural delay or isolated status-controller outage"}
+{"timestamp": 1795645733.7893963, "event": "fault-recovered"}
+{"timestamp": 1795645872.8037095, "event": "restored", "kind": "status", "name": null}
+{"timestamp": 1795645873.1289654, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795645873.5149245, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795646045.8089323, "event": "restored", "kind": "settlement", "name": null}
+{"timestamp": 1795646048.3049595, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 1, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": ["edac7540-5463-4879-8bc8-c111ace30b50"]}
+{"timestamp": 1795646048.3094916, "event": "restored", "kind": "patch", "name": "actions-handler"}

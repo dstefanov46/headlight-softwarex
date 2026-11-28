@@ -1,0 +1,16 @@
+614db9f3fd942663ff05929967394dbc19728363481616d36d57be49f623efe2  results/headlight-v2-live/bundle-full-seed-601/adjacency.json
+a7d7c5509868429e03db2834a91cb738095cd82ad8b873224cab0376363efb37  results/headlight-v2-live/bundle-full-seed-601/calibration.json
+f00e9f7ec37c0fe4d2850a9140b454dcb33aa611c9926648b225467f0028649a  results/headlight-v2-live/bundle-full-seed-601/checkpoint.pt
+786f2b450da32eb309a46557815ed7de255565585e3ee5b053877c67d80720aa  results/headlight-v2-live/bundle-full-seed-601/feature_schema.json
+4c9a5e14bf7591843eab190c2e7484770f8268708e47e35973ab9b84c27d2d04  results/headlight-v2-live/bundle-full-seed-601/metadata.json
+844bdea5efcd1f4ce7ddffc13c267fc23a8d26b6a2aa0cf8de61f65eef65a9d0  results/headlight-v2-live/bundle-full-seed-601/model_config.json
+c7adcaa63849d66a170d5c5b2906a8481ad8381489099bab5e8ca0742d5aa69b  results/synthetic-headlight-v2/large-v2-policy/manifest.json
+b2cfbae9a2a4fbbc5d45f446e43f6f4356582708ed3ffad8880ffa1922b15137  results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-session-excerpts.jsonl
+b60674ea9bab30ebcc512f87e42d6651adbbc167964c2c3b0a99f74b82faf96a  results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer-settings.txt
+347a9280563da2446eeff98275c29bec208a15df5c8ace6b80dd80792fbbbc66  results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer.py
+6dc41e7063df4e53ca98710bee42ce8e8ebe4c9e175ed1522c6ff608888bb706  results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/recovery-manifest.json
+5747669a1a4985a8be60b23933728d2d1801c72639de0d37333b49a9f410b8fd  results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verify_provenance.py
+1606fc5fe54ea2f063f2dbdd9c12c108c88dec763f6628719ee3fafefbbe5709  results/synthetic-headlight-v2/training-v2-policy-accepted/README.md
+7c1cd6bcb01b4ef30a520e686b109528df86d203f9cff81c1766247b56e811b4  results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json
+4ba24f5ee82d1ac028ca3afd0993b8620fa803318de18b04aca1cf1cfd7950d2  results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json
+bafb37ba46ae9b18aa9e208c0f0e7017189eb6ff947f17720972eb01604fb2cf  results/synthetic-headlight-v2/training-v2-policy-final/training-report.json

@@ -1,0 +1,11 @@
+{
+  "status": "incomplete",
+  "live_success": false,
+  "completed_steps": [
+    "gateway-endpoints"
+  ],
+  "dependency_env": {
+    "HEADLIGHT_KUBECONFIG": "/home/stefanovaleksandar130/headlight-jsa/.kube/headlight-testbed.config"
+  },
+  "gateway_changed": true
+}

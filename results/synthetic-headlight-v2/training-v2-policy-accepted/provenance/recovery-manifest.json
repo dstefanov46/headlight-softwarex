@@ -1,0 +1,142 @@
+{
+  "record_type": "new recovery explanation, not an original training artifact",
+  "recovered_on": "2026-11-28",
+  "archive": {
+    "local_path": "../headlight-jsa-and-chat.zip",
+    "sha256": "d49918435a02c530b9089b80344bc51369aca2fcc64f676eb01c1973264cb193",
+    "bytes": 1232084871
+  },
+  "recovered_artifacts": [
+    {
+      "path": "results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json",
+      "sha256": "4ba24f5ee82d1ac028ca3afd0993b8620fa803318de18b04aca1cf1cfd7950d2",
+      "bytes": 76218
+    },
+    {
+      "path": "results/synthetic-headlight-v2/training-v2-policy-final/training-report.json",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/training-v2-policy-final/training-report.json",
+      "sha256": "bafb37ba46ae9b18aa9e208c0f0e7017189eb6ff947f17720972eb01604fb2cf",
+      "bytes": 42416
+    },
+    {
+      "path": "results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json",
+      "sha256": "7c1cd6bcb01b4ef30a520e686b109528df86d203f9cff81c1766247b56e811b4",
+      "bytes": 33860
+    },
+    {
+      "path": "results/synthetic-headlight-v2/large-v2-policy/manifest.json",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/large-v2-policy/manifest.json",
+      "sha256": "c7adcaa63849d66a170d5c5b2906a8481ad8381489099bab5e8ca0742d5aa69b",
+      "bytes": 70229
+    },
+    {
+      "path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer.py",
+      "archive_member": "headlight-jsa/experiments/train_headlight_v2_synthetic.py",
+      "sha256": "347a9280563da2446eeff98275c29bec208a15df5c8ace6b80dd80792fbbbc66",
+      "bytes": 27424
+    },
+    {
+      "path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-session-excerpts.jsonl",
+      "archive_member": "chat/rollout-2026-09-23T21-18-23-01a0cfb4-6f23-72d2-b27f-d0155ee94fa3.jsonl",
+      "source_line_numbers_1_based": [
+        3611,
+        3616,
+        3849,
+        3856,
+        3868,
+        3981,
+        3984
+      ],
+      "sha256": "b2cfbae9a2a4fbbc5d45f446e43f6f4356582708ed3ffad8880ffa1922b15137",
+      "bytes": 9636,
+      "extraction": "Concatenation of complete original lines, unchanged and in source order."
+    },
+    {
+      "path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer-settings.txt",
+      "archive_member": "chat/rollout-2026-09-23T21-18-23-01a0cfb4-6f23-72d2-b27f-d0155ee94fa3.jsonl",
+      "source_line_number_1_based": 3130,
+      "json_pointer": "/payload/item/stdout",
+      "character_slice": [
+        8720,
+        16291
+      ],
+      "extraction": "Exact UTF-8 encoding of the contiguous original stdout substring. No edits.",
+      "sha256": "b60674ea9bab30ebcc512f87e42d6651adbbc167964c2c3b0a99f74b82faf96a",
+      "bytes": 7571
+    }
+  ],
+  "archived_checkpoints": [
+    {
+      "stage": "training-v2-policy-boundary",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/training-v2-policy-boundary/full-seed-601.pt",
+      "sha256": "260b46f9f8d7f076a78ca88805a3842503f3c3fd6efc9bb67a77d113d753756c",
+      "bytes": 393807,
+      "committed": false
+    },
+    {
+      "stage": "training-v2-policy-final",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/training-v2-policy-final/full-seed-601.pt",
+      "sha256": "08c96a5b2985ab5c07042b7c39b669f0c8a5d3394486bfc77acf8860cbba023f",
+      "bytes": 393807,
+      "committed": false
+    },
+    {
+      "stage": "training-v2-policy-accepted",
+      "archive_member": "headlight-jsa/results/synthetic-headlight-v2/training-v2-policy-accepted/full-seed-601.pt",
+      "sha256": "57c73dd0ae355d361c606f5ea185585e1281c5ed6acfcf5d12c6e940c4163571",
+      "bytes": 393807,
+      "committed": false
+    }
+  ],
+  "search_notes": [
+    "Original report absent from working tree and all-ref Git path history.",
+    "Found original reports, dataset manifest, checkpoints, trainer and execution session in existing local archive.",
+    "Sibling files and other existing ZIP inventories checked. No new training performed."
+  ],
+  "session_excerpt_mapping": [
+    {
+      "excerpt_line": 1,
+      "source_line": 3611,
+      "ordinal": 3610,
+      "timestamp": "2026-09-24T09:33:54.801Z"
+    },
+    {
+      "excerpt_line": 2,
+      "source_line": 3616,
+      "ordinal": 3615,
+      "timestamp": "2026-09-24T09:33:59.768Z"
+    },
+    {
+      "excerpt_line": 3,
+      "source_line": 3849,
+      "ordinal": 3848,
+      "timestamp": "2026-09-24T09:55:49.157Z"
+    },
+    {
+      "excerpt_line": 4,
+      "source_line": 3856,
+      "ordinal": 3855,
+      "timestamp": "2026-09-24T09:55:55.788Z"
+    },
+    {
+      "excerpt_line": 5,
+      "source_line": 3868,
+      "ordinal": 3867,
+      "timestamp": "2026-09-24T09:56:11.225Z"
+    },
+    {
+      "excerpt_line": 6,
+      "source_line": 3981,
+      "ordinal": 3980,
+      "timestamp": "2026-09-24T10:17:00.700Z"
+    },
+    {
+      "excerpt_line": 7,
+      "source_line": 3984,
+      "ordinal": 3983,
+      "timestamp": "2026-09-24T10:17:05.375Z"
+    }
+  ]
+}

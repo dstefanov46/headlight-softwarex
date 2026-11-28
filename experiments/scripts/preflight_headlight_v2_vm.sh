@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if (( $# > 0 )); then
+  script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+  exec "${HEADLIGHT_PREFLIGHT_PYTHON:-python3}" "$script_dir/preflight_capture.py" "$@"
+fi
+
 namespace=${HEADLIGHT_NAMESPACE:-trainticket}
 artifact_dir=${HEADLIGHT_PREFLIGHT_ARTIFACT_DIR:-results/headlight-v2-live/preflight}
 prometheus_url=${HEADLIGHT_PREFLIGHT_PROMETHEUS_URL:-}

@@ -1,0 +1,28 @@
+{
+  "kind": "Deployment",
+  "metadata": {
+    "name": "ts-auth",
+    "namespace": "trainticket",
+    "uid": "043a40a2-eaf4-4611-b99e-dbea5b7aa4e1",
+    "generation": 24,
+    "labels": {
+      "propagationpolicy.karmada.io/permanent-id": "712bcd1d-8cd0-435e-b4c4-2be2578a375a"
+    }
+  },
+  "spec": {
+    "replicas": 3,
+    "selector": {
+      "matchLabels": {
+        "app": "ts-auth"
+      }
+    }
+  },
+  "status": {
+    "observedGeneration": 24,
+    "replicas": 3,
+    "readyReplicas": 3,
+    "availableReplicas": 3,
+    "conditions": [],
+    "containerStatuses": []
+  }
+}

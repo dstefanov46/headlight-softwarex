@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "uid": "7bf2eb20-a83d-4a33-895e-0498940bf9bf",
+    "name": "crp-owned-ts-auth",
+    "namespace": "trainticket",
+    "resourceVersion": "138920"
+  },
+  "spec": {
+    "conflictResolution": "Overwrite",
+    "placement": {
+      "clusterTolerations": [
+        {
+          "effect": "NoExecute",
+          "key": "cluster.karmada.io/not-ready",
+          "operator": "Exists",
+          "tolerationSeconds": 300
+        },
+        {
+          "effect": "NoExecute",
+          "key": "cluster.karmada.io/unreachable",
+          "operator": "Exists",
+          "tolerationSeconds": 300
+        }
+      ],
+      "replicaScheduling": {
+        "replicaDivisionPreference": "Weighted",
+        "replicaSchedulingType": "Divided",
+        "weightPreference": {
+          "staticWeightList": [
+            {
+              "targetCluster": {
+                "clusterNames": [
+                  "cluster2"
+                ]
+              },
+              "weight": 1
+            },
+            {
+              "targetCluster": {
+                "clusterNames": [
+                  "cluster3"
+                ]
+              },
+              "weight": 2
+            }
+          ]
+        }
+      }
+    },
+    "preemption": "Never",
+    "priority": 0,
+    "resourceSelectors": [
+      {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "ts-auth",
+        "namespace": "trainticket"
+      }
+    ],
+    "schedulerName": "default-scheduler",
+    "suspension": {
+      "dispatching": false
+    }
+  }
+}

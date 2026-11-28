@@ -9,10 +9,10 @@ Before a release:
 3. Record commit, dependency, cluster, image, seed, workload, and model bundle
    metadata; archive the validated data and figures.
 4. Keep the source version in `VERSION`, `CITATION.cff`, and `.zenodo.json`
-   aligned. This branch identifies code version 2.0.0. Add a release date and
+   aligned. This branch identifies code version 3.0.0. Add a release date and
    DOI only after creating the corresponding tag and Zenodo record.
 
-The metadata identifies version 2.0.0 without claiming that a Zenodo record or
+The metadata identifies version 3.0.0 without claiming that a Zenodo record or
 DOI exists. Cite the repository using `CITATION.cff`; cite a Zenodo record only
 after it has been created.
 

@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "config": {
+    "namespace": "trainticket",
+    "deployment": "ts-auth",
+    "crp": "ts-auth",
+    "members": [
+      "cluster2",
+      "cluster3"
+    ],
+    "api_context": "karmada-apiserver",
+    "host_context": "karmada-host",
+    "host_node": "karmada-host-control-plane",
+    "controller_namespace": "crp-system",
+    "controller": "crp-controller-manager",
+    "interval_seconds": 2,
+    "timeout_seconds": 300,
+    "fault_seconds": 30,
+    "gateway": {
+      "context": "cluster1",
+      "namespace": "trainticket",
+      "service": "trainticket-gateway",
+      "port": 8080
+    }
+  },
+  "scenario": "stale-status",
+  "id": "crp-58a5c2411470",
+  "undo": [
+    {
+      "kind": "patch",
+      "context": "karmada-host",
+      "resource": "statefulset",
+      "name": "actions-handler",
+      "namespace": "actions-handler-system",
+      "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c",
+      "pointer": "/spec/replicas",
+      "before": 1,
+      "after": 0,
+      "restored": true
+    },
+    {
+      "kind": "settlement",
+      "counts": [
+        1,
+        2
+      ],
+      "uid": "043a40a2-eaf4-4611-b99e-dbea5b7aa4e1",
+      "restored": true
+    },
+    {
+      "kind": "patch",
+      "context": "karmada-apiserver",
+      "resource": "controlledreplicapropagations.policy.nephele-project.eu",
+      "name": "ts-auth",
+      "namespace": "trainticket",
+      "uid": "660b3b55-ab5e-4c54-bb22-4e9eb73eb5ab",
+      "pointer": "/spec",
+      "before": {
+        "placements": [
+          {
+            "clusterName": "cluster2",
+            "replicas": 1
+          },
+          {
+            "clusterName": "cluster3",
+            "replicas": 2
+          }
+        ],
+        "strategy": {
+          "maxUnavailable": 0
+        },
+        "targetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "ts-auth"
+        }
+      },
+      "after": {
+        "placements": [
+          {
+            "clusterName": "cluster2",
+            "replicas": 5
+          },
+          {
+            "clusterName": "cluster3",
+            "replicas": 5
+          }
+        ],
+        "strategy": {
+          "maxUnavailable": 0
+        },
+        "targetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "ts-auth"
+        }
+      },
+      "restored": true
+    },
+    {
+      "kind": "patch",
+      "context": "karmada-apiserver",
+      "resource": "controlledreplicapropagations.policy.nephele-project.eu",
+      "name": "ts-auth",
+      "namespace": "trainticket",
+      "uid": "660b3b55-ab5e-4c54-bb22-4e9eb73eb5ab",
+      "pointer": "/spec",
+      "before": {
+        "placements": [
+          {
+            "clusterName": "cluster2",
+            "replicas": 5
+          },
+          {
+            "clusterName": "cluster3",
+            "replicas": 5
+          }
+        ],
+        "strategy": {
+          "maxUnavailable": 0
+        },
+        "targetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "ts-auth"
+        }
+      },
+      "after": {
+        "placements": [
+          {
+            "clusterName": "cluster2",
+            "replicas": 2
+          },
+          {
+            "clusterName": "cluster3",
+            "replicas": 8
+          }
+        ],
+        "strategy": {
+          "maxUnavailable": 0
+        },
+        "targetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "ts-auth"
+        }
+      },
+      "restored": true
+    },
+    {
+      "kind": "status",
+      "uid": "043a40a2-eaf4-4611-b99e-dbea5b7aa4e1",
+      "restored": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "apiVersion": "v1",
+  "kind": "ResourceQuota",
+  "metadata": {
+    "name": "crp-a97b64f97dc3",
+    "namespace": "trainticket",
+    "labels": {
+      "headlight-crp-trial": "crp-a97b64f97dc3"
+    }
+  },
+  "spec": {
+    "hard": {
+      "pods": "24"
+    }
+  }
+}

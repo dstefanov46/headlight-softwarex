@@ -1,0 +1,48 @@
+{
+  "status": "planned",
+  "execute": true,
+  "config": {
+    "namespace": "trainticket",
+    "deployment": "ts-auth",
+    "crp": null,
+    "members": [
+      "cluster2",
+      "cluster3"
+    ],
+    "api_context": "karmada-apiserver",
+    "host_context": "karmada-host",
+    "host_node": "karmada-host-control-plane",
+    "controller_namespace": "crp-system",
+    "controller": "crp-controller-manager",
+    "interval_seconds": 2,
+    "timeout_seconds": 300,
+    "fault_seconds": 30,
+    "gateway": {
+      "context": "cluster1",
+      "namespace": "trainticket",
+      "service": "trainticket-gateway",
+      "port": 8080
+    }
+  },
+  "scenarios": [
+    "insufficient-capacity"
+  ],
+  "transition": [
+    [
+      5,
+      5
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "target": 10,
+  "maxUnavailable": 0,
+  "faults": {
+    "stale-status": "synthetic optimistic Deployment.status.availableReplicas=13 during observed expansion",
+    "insufficient-capacity": "unique destination namespace pod quota, verified admission denial",
+    "restart": "scale saved CRP controller desired replicas to zero during observed expansion then restore",
+    "partition": "exact tagged host node OUTPUT/FORWARD rules for destination member API, verified reachability probes"
+  }
+}

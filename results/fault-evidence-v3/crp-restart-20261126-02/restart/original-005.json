@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "name": "crp-controller-manager",
+    "namespace": "crp-system",
+    "uid": "33ede152-d6e3-4d47-9e25-6450f19023d9",
+    "resourceVersion": "87083",
+    "generation": 3
+  },
+  "resource": "deployment",
+  "changed_field": "/spec/replicas",
+  "original_value": 1
+}

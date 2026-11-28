@@ -9,7 +9,7 @@ The [evaluation archive](../results/controller-archive/README.md) provides the
 selected run index, artifact hashes and summary aggregates. Run:
 
 ```bash
-python experiments/validate_softwarex_evaluation.py --output results/controller-archive/validation.json
+python experiments/validate_softwarex_evaluation.py
 ```
 
 The report returns `validation_status=validated` after verifying all 60 cells and

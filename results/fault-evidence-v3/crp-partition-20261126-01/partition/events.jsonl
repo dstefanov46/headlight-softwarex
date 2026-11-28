@@ -1,0 +1,15 @@
+{"timestamp": 1795682787.4738843, "event": "mutation", "resource": "statefulset", "name": "actions-handler", "pointer": "/spec/replicas"}
+{"timestamp": 1795682789.7923493, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 0, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": []}
+{"timestamp": 1795682790.6585777, "event": "writers-isolated", "ai_components": 1}
+{"timestamp": 1795682792.9741344, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795682971.5683877, "event": "baseline-verified", "available": 10, "placements": [5, 5]}
+{"timestamp": 1795682972.2663503, "event": "partition-active", "address": "172.18.0.4", "port": 6443, "confound": "blocks host node egress to one member API; member pods remain accessible via independent contexts"}
+{"timestamp": 1795682972.4919467, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795683012.292785, "event": "restored", "kind": "iptables", "name": null}
+{"timestamp": 1795683012.537759, "event": "restored", "kind": "iptables", "name": null}
+{"timestamp": 1795683012.6380498, "event": "fault-recovered"}
+{"timestamp": 1795683197.0727434, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795683197.4725952, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795683370.6699967, "event": "restored", "kind": "settlement", "name": null}
+{"timestamp": 1795683373.249239, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 1, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": ["cf56a25b-2ba8-439e-aae8-76075775eb8f"]}
+{"timestamp": 1795683373.2524395, "event": "restored", "kind": "patch", "name": "actions-handler"}

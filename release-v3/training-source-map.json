@@ -1,0 +1,86 @@
+[
+  {
+    "destination": "results/synthetic-headlight-v2/large-v2-policy/manifest.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/large-v2-policy/manifest.json",
+    "sha256": "c7adcaa63849d66a170d5c5b2906a8481ad8381489099bab5e8ca0742d5aa69b",
+    "bytes": 70229
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/README.md",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/README.md",
+    "sha256": "1606fc5fe54ea2f063f2dbdd9c12c108c88dec763f6628719ee3fafefbbe5709",
+    "bytes": 10866
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/SHA256SUMS",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/SHA256SUMS",
+    "sha256": "40373851048997bbbe689b6f11830f53ffde358945199977422196d891c5381a",
+    "bytes": 2279
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-session-excerpts.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-session-excerpts.jsonl",
+    "sha256": "b2cfbae9a2a4fbbc5d45f446e43f6f4356582708ed3ffad8880ffa1922b15137",
+    "bytes": 9636
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer-settings.txt",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer-settings.txt",
+    "sha256": "b60674ea9bab30ebcc512f87e42d6651adbbc167964c2c3b0a99f74b82faf96a",
+    "bytes": 7571
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer.py",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer.py",
+    "sha256": "347a9280563da2446eeff98275c29bec208a15df5c8ace6b80dd80792fbbbc66",
+    "bytes": 27424
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/recovery-manifest.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/recovery-manifest.json",
+    "sha256": "6dc41e7063df4e53ca98710bee42ce8e8ebe4c9e175ed1522c6ff608888bb706",
+    "bytes": 5337
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verification.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verification.json",
+    "sha256": "11274eb1b6781af364430e99e85042b8efe65f9a83a0c99c3c40cce064f61903",
+    "bytes": 1360
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verify_provenance.py",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verify_provenance.py",
+    "sha256": "5747669a1a4985a8be60b23933728d2d1801c72639de0d37333b49a9f410b8fd",
+    "bytes": 7011
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json",
+    "sha256": "7c1cd6bcb01b4ef30a520e686b109528df86d203f9cff81c1766247b56e811b4",
+    "bytes": 33860
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json",
+    "sha256": "4ba24f5ee82d1ac028ca3afd0993b8620fa803318de18b04aca1cf1cfd7950d2",
+    "bytes": 76218
+  },
+  {
+    "destination": "results/synthetic-headlight-v2/training-v2-policy-final/training-report.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_path": "results/synthetic-headlight-v2/training-v2-policy-final/training-report.json",
+    "sha256": "bafb37ba46ae9b18aa9e208c0f0e7017189eb6ff947f17720972eb01604fb2cf",
+    "bytes": 42416
+  }
+]

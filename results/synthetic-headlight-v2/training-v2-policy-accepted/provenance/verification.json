@@ -1,0 +1,27 @@
+{
+  "record_type": "new verification result, not an original training artifact",
+  "verified_on": "2026-11-28",
+  "archive_sha256": "d49918435a02c530b9089b80344bc51369aca2fcc64f676eb01c1973264cb193",
+  "original_artifacts_byte_identical": 7,
+  "json_and_jsonl_valid": true,
+  "artifact_hashes_verified": true,
+  "bundle_id": "c37050a44dd2fc876bf6523aaeabdd364af7608ffeee5e1586a6cb8bbaaaeb4a",
+  "bundle_component_hashes_verified": {
+    "adjacency": "614db9f3fd942663ff05929967394dbc19728363481616d36d57be49f623efe2",
+    "calibration": "a7d7c5509868429e03db2834a91cb738095cd82ad8b873224cab0376363efb37",
+    "checkpoint": "f00e9f7ec37c0fe4d2850a9140b454dcb33aa611c9926648b225467f0028649a",
+    "feature_schema": "786f2b450da32eb309a46557815ed7de255565585e3ee5b053877c67d80720aa",
+    "model_config": "844bdea5efcd1f4ce7ddffc13c267fc23a8d26b6a2aa0cf8de61f65eef65a9d0"
+  },
+  "archived_accepted_checkpoint_sha256": "57c73dd0ae355d361c606f5ea185585e1281c5ed6acfcf5d12c6e940c4163571",
+  "bundle_checkpoint_tensor_count": 72,
+  "all_bundle_tensors_byte_identical_to_accepted_checkpoint": true,
+  "omitted_buffers_verified_against_bundle_components": [
+    "adjacency.allowed_mask",
+    "adjacency.static_adjacency",
+    "service_type_ids"
+  ],
+  "report_chain_and_partitions_verified": true,
+  "dataset_contents_revalidated": false,
+  "training_executed": false
+}

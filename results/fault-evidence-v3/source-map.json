@@ -1,0 +1,992 @@
+[
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/components.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/components.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/deployments.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/deployments.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/events.jsonl",
+    "sha256": "a59cc48c49b11967741ee1fa0dfa31f5650956dc4d1c4c82dc3a31e55070ef26",
+    "bytes": 1510
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/inventory.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/inventory.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/journal.json",
+    "sha256": "2f17b7e67358b052bcc007999a6432a3c1d8f5c46388d95cadc71a82c1703c63",
+    "bytes": 3524
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/observations.jsonl.gz",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/observations.jsonl",
+    "sha256": "6b5916e3bacaa0dd6181be4c8c7ebc51d2cc6f3c165e515cdbaea4138ad0cc8b",
+    "bytes": 73861211,
+    "original_uncompressed_path": "results/fault-evidence-v3/crp-retry-20261125-04/normal/observations.jsonl",
+    "storage_path": "results/fault-evidence-v3/crp-retry-20261125-04/normal/observations.jsonl.gz",
+    "storage_format": "gzip",
+    "storage_sha256": "a12d8eec5e3fa1811e6573ec62a5e1c8a58b6728e5f3d0ee16cb0cf76859ac1f",
+    "storage_bytes": 7591103
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-001.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/original-001.json",
+    "sha256": "9df445989df23eaa5850b5168fb4ee5c7427c6f4c70b438ee87f8b305a39ca96",
+    "bytes": 289
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-003.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/original-003.json",
+    "sha256": "cd424f8440addc66c90ffd64de6a8ab68587a95faa244f8dc72ec158de587ac9",
+    "bytes": 643
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-004.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/original-004.json",
+    "sha256": "bca54770d8f2a86c8b2175237c513fb638e720af38c556aff727468f2d2f9693",
+    "bytes": 643
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-propagation-policy.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/original-propagation-policy.json",
+    "sha256": "ee3bbb618128029e96cf67f92d789995c0e1d07397c938cd753685f95c328e47",
+    "bytes": 1534
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-target-deployment.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/original-target-deployment.json",
+    "sha256": "b15cda579929dfcaa34cea195f2a64a079783e777e7897aba8ab811d4f31e04f",
+    "bytes": 571
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/prometheus.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/prometheus.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/requests.jsonl",
+    "sha256": "6fb225f46707772ecbcf7ed6e11a63ba8a19da775a5ed4aea1d7d1efd435fbfc",
+    "bytes": 76592
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/running-identities.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/running-identities.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/normal/summary.json",
+    "sha256": "856f95a36393b8b0c74bd6f65020d39c1dad1205e7ad7e879f6760cb06911f34",
+    "bytes": 737
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/plan.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/plan.json",
+    "sha256": "edd0b4035ed6bef82da1e47db10b87835f3465c89c2e734a65c33521d8f5e26b",
+    "bytes": 1326
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/components.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/components.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/deployments.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/deployments.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/events.jsonl",
+    "sha256": "52eb34c8a16bc9804c6a11b3736167be28729019f045f84f9af525b963c157a2",
+    "bytes": 1682
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/inventory.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/inventory.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/journal.json",
+    "sha256": "e618cd10972f90ceebb41f159798b78fbdf57a8b3929de94daaab4b6943c6ea8",
+    "bytes": 3643
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/observations.jsonl.gz",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/observations.jsonl",
+    "sha256": "9fd35e4c4d0d974ebcd4dee067244700e24b07b32720046eb5573122c6bdcd97",
+    "bytes": 55295452,
+    "original_uncompressed_path": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/observations.jsonl",
+    "storage_path": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/observations.jsonl.gz",
+    "storage_format": "gzip",
+    "storage_sha256": "08c61c60c07d21e351f108db67455c754305b7b0e5cabd9a99622000f4d552a1",
+    "storage_bytes": 5560031
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-001.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/original-001.json",
+    "sha256": "3738fab36bd1636f48df888ba9699f9a135b03b296cebb8e54a8751675af8251",
+    "bytes": 289
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-003.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/original-003.json",
+    "sha256": "4a0952d3b646ab264766f59cc09361b6665fa5d4ff5ef45d1d7144703de468ae",
+    "bytes": 643
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-004.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/original-004.json",
+    "sha256": "769a6e58dc2025cd4b502e286bc5ba0cf89e4800fa2880c80c1bf8660e046929",
+    "bytes": 643
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-propagation-policy.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/original-propagation-policy.json",
+    "sha256": "7e31a726e5ea2eaec2693b39c8121a2604e0f2b505354a22ecba49f2d6b73ffd",
+    "bytes": 1534
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-status.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/original-status.json",
+    "sha256": "b7d27b0d7e60059816059d679e90cb4a48ee514242764255c94b6f568d5ccb22",
+    "bytes": 577
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-target-deployment.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/original-target-deployment.json",
+    "sha256": "d1ebc8fa04ac52a56817329f63d60ce2656cac2b0cdceb5af137a46e91962901",
+    "bytes": 571
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/prometheus.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/prometheus.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/requests.jsonl",
+    "sha256": "78453a5d81699daffe66988f7d2f690fb1ce7243988d94f23e6c741f34678eb9",
+    "bytes": 51052
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/running-identities.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/running-identities.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/stale-status/summary.json",
+    "sha256": "cac48f5de3d30d8cc529eeaf5f6077bb6b890342103233f104eed1c167a43816",
+    "bytes": 754
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-retry-20261125-04/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-retry-20261125-04/summary.json",
+    "sha256": "1910c7d60033c70c2f58a9a424058acfe14d4a9412e06d439f7a296f4942351e",
+    "bytes": 1677
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/binding-before-cleanup-repair.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/binding-before-cleanup-repair.json",
+    "sha256": "aa2614d5acf66a50667d5088fddcc2163d283a8e401481bef986dc957f77d264",
+    "bytes": 5786
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/components.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/components.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/deployments.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/deployments.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/events.jsonl",
+    "sha256": "f231870931709d5559e22fb204d777daca72c999a060ac87cf90e047e8788ed2",
+    "bytes": 1953
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/inventory.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/inventory.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/journal.json",
+    "sha256": "191a43f5ebdedc65ace6a147f031034f512406e61615cc95fa3774fe94851a46",
+    "bytes": 3749
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl.gz",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl",
+    "sha256": "b062d6d13858362a8e1fcdc8544580dc72c258a085e835d3b293d8df08031dc4",
+    "bytes": 104670937,
+    "original_uncompressed_path": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl",
+    "storage_path": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl.gz",
+    "storage_format": "gzip",
+    "storage_sha256": "f6128bc129b18aae2421e8ffbc48166be621e85a1c8adb23e941f29bc93027b6",
+    "storage_bytes": 9210112
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-001.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-001.json",
+    "sha256": "2d49004c4e26b3d51a8d4c6c7d8d608bc54100e74764b1c11d49236f8c063e18",
+    "bytes": 290
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-003.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-003.json",
+    "sha256": "f3f62deafc8e31c643865437aa93b9333f583cdf3258e6adc9e980346dec762a",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-005.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-005.json",
+    "sha256": "f94f03826eb1e7e3f0463592320ce5ee3f26a4109c34afc9bd0db32b0bbca097",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-propagation-policy.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-propagation-policy.json",
+    "sha256": "a23bdfc2fda097b8b1047a49242386d76b1e237a94f0f47f8c11ce323b7662f0",
+    "bytes": 1534
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-target-deployment.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-target-deployment.json",
+    "sha256": "177647d65cd0ef91d32035bec2064f72d3b0f3f47058a82f0f6aa929112fc768",
+    "bytes": 573
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/prometheus.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/prometheus.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota-delete-options.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota-delete-options.json",
+    "sha256": "9fe1165a1991d8895dcdadcd8259f7a71a1f1f6437a0051e8fa5badda5e05b3a",
+    "bytes": 127
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota.json",
+    "sha256": "ef61e016e46b30a6ea4082ba07a3ff05cdb3b572a54a1933cfb3f51cb89fd410",
+    "bytes": 262
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/requests.jsonl",
+    "sha256": "4ea04808a406aca1ea45945bd2926b313e9dedf18c43e9e68399d9ba28be601d",
+    "bytes": 101130
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/running-identities.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/running-identities.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/summary.json",
+    "sha256": "6b18b1d3e1e3009bf7a61ccbd83aa7121a5bf618fb9db0f8bc6739edcd4b2fa6",
+    "bytes": 875
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/plan.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/plan.json",
+    "sha256": "4718ac165a57f0e98c8271ea0151b6aa8471112b135f4a436d6ba6ef6259b6f8",
+    "bytes": 1260
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/summary.json",
+    "sha256": "f69edfd9ac52116ec342d99ca61d617da075e985a9eda3ce31dc80aa37a66b4c",
+    "bytes": 1012
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity.log",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity.log",
+    "sha256": "c43e64e955fb4eae98d2c0b95be2f25edf3c9fdec3a9d451f97d5c7bdba8b147",
+    "bytes": 887
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/progress.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/progress.json",
+    "sha256": "f2205778bfca2e031f69759c1a096ed7819b65f5b3db081d3304d7503eb751d0",
+    "bytes": 970
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/plan.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/plan.json",
+    "sha256": "aee672da7cafc501c9111d1ff1f75b9874f7290f09a979eaffa3cf049b8cdfdc",
+    "bytes": 1251
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/components.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/components.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/deployments.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/deployments.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/events.jsonl",
+    "sha256": "b93e536efb3e0ea0d152d65124365a32fc062f275c1f560f6e2b1df78fc73023",
+    "bytes": 1896
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/injected-status-receipt.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/injected-status-receipt.json",
+    "sha256": "80f38806d605b28d972ac50d515005d1ee3048a98a6610bd1430b9c5206bfea5",
+    "bytes": 577
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/inventory.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/inventory.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/journal.json",
+    "sha256": "3eddfcb6bda06893c146b3a1cfe83a33fe55124f7f6650b7c2b43574df0b319a",
+    "bytes": 3643
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl.gz",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl",
+    "sha256": "e957e6880265c948235f5c18da7a5970555a280169d7bd73bfad8bff087071e6",
+    "bytes": 71899367,
+    "original_uncompressed_path": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl",
+    "storage_path": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl.gz",
+    "storage_format": "gzip",
+    "storage_sha256": "8a59cd207187f60737a906d2e53fcce21765e4fc3a84b3ddddad01c7e87c084e",
+    "storage_bytes": 6468539
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-001.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-001.json",
+    "sha256": "4141e9abd2af8da60f2dee8bd9c9919fca2ba533577ec2288b7cbf0accb08697",
+    "bytes": 290
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-003.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-003.json",
+    "sha256": "687af75ae5b9553eb264d82bb8f1d5b8735a2613778ff56c06c517cf6f418767",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-004.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-004.json",
+    "sha256": "7fe45e83d314b3bc5765410593eee18de0936935eaa6e670b333c46cc9f36ab0",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-propagation-policy.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-propagation-policy.json",
+    "sha256": "42e4678031aee8dcd903d8664376af979014c3a1c94ebd1cdb052301485f5c27",
+    "bytes": 1534
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-status.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-status.json",
+    "sha256": "8f7470af475bcba8c726356d948dc0d6711c9ce2a8848aed61269059f8f087fa",
+    "bytes": 577
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-target-deployment.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-target-deployment.json",
+    "sha256": "9dd044f7a4f7671d68dd53476eaba7e84242ee4fba04890ed1b19cfe60d75057",
+    "bytes": 573
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/prometheus.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/prometheus.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/requests.jsonl",
+    "sha256": "dcb5a169199552226b2b939d49fe5b21c6097786ea974aad106d098c48c663fb",
+    "bytes": 78483
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/running-identities.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/running-identities.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/summary.json",
+    "sha256": "2893b5e4751db14a63964f6ae4f0ca1e54eb50c548e5b4976b717ff957f332ec",
+    "bytes": 808
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status/summary.json",
+    "sha256": "e289de1c18a677ce453ae56b7957a1079f78d008df22f25f1ef0c9467ee9960f",
+    "bytes": 922
+  },
+  {
+    "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status.log",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/remaining-crp-20261125-02/stale-status.log",
+    "sha256": "e516fc9e221b0484fec3dac4e7a0aafea87c7e3c3229fa9cb3b068794f53689b",
+    "bytes": 813
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/plan.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/plan.json",
+    "sha256": "aa025e8ef76afd653f3ea130bc25bb90c8b98a27b10a13b6fc66d3646fb1e4fe",
+    "bytes": 1246
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/components.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/components.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/deployments.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/deployments.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/events.jsonl",
+    "sha256": "fdd45f5646f8871a7d6567b84432799cb4c117fe6b0b7d3136b84019146a0585",
+    "bytes": 2394
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/inventory.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/inventory.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/journal.json",
+    "sha256": "8dc4b23801746a64e599425cc6c519830881b11d39a85c395ced2d1eb0301e14",
+    "bytes": 3868
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/observations.jsonl.gz",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/observations.jsonl",
+    "sha256": "d80e42c0689a01c178e2fead1b6a1180df3c71a662707f85eeb2f16f998f22f0",
+    "bytes": 109323500,
+    "original_uncompressed_path": "results/fault-evidence-v3/crp-restart-20261126-02/restart/observations.jsonl",
+    "storage_path": "results/fault-evidence-v3/crp-restart-20261126-02/restart/observations.jsonl.gz",
+    "storage_format": "gzip",
+    "storage_sha256": "615dcf9b658e5b769b98c03e553a2b53667667f3bdb1d13c1c5226fe781450f1",
+    "storage_bytes": 9780627
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-001.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/original-001.json",
+    "sha256": "7092c4a873d951d4516acca958f6f9ae984abb10d84fe9ecebe92e80b9ac742a",
+    "bytes": 290
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-003.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/original-003.json",
+    "sha256": "2c3c05384f73439415caeb0c517ea46fd869bfba52e620b077ab18c0877e7e2c",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-004.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/original-004.json",
+    "sha256": "49112d0fd89cb7ab75674de6876ead9615bb603204873440f010409d52bf7bfc",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-005.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/original-005.json",
+    "sha256": "e35d73d72ee9b8644f3f52193895c64b9dd48a32a61ad67179247a51eda7b9f5",
+    "bytes": 283
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-propagation-policy.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/original-propagation-policy.json",
+    "sha256": "321aa7a12e90ead35f57d695287bf4900d3edef617299ae5265e32da2451c1b2",
+    "bytes": 1534
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-target-deployment.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/original-target-deployment.json",
+    "sha256": "74be520be2824e7816f177fd2a7c5db4a0ef428175dc5bccebbda07d784a3a68",
+    "bytes": 573
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/prometheus.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/prometheus.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/requests.jsonl",
+    "sha256": "3fdd5cef9ae4dde2c1ba0a224da5b48d3eee11861208cecc373b5eebcde4ce89",
+    "bytes": 60985
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/running-identities.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/running-identities.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/restart/summary.json",
+    "sha256": "cd857dcc6702c744e761692dee97fd437cfa41ff60b4ecad4860c48ddf549e03",
+    "bytes": 769
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-02/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-02/summary.json",
+    "sha256": "1beba9c39829d31b908b7b0077307f7c6e04d2aa6b7feddd2bb7aa37b6fe8f52",
+    "bytes": 883
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/components.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/components.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/deployments.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/deployments.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/events.jsonl",
+    "sha256": "5f7eee6a4f339fac5bae6f0d533769e8dfd20bdbd4a3236467a236433b0d7330",
+    "bytes": 1964
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/inventory.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/inventory.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/journal.json",
+    "sha256": "b621cfc248c98d13a31599e03e72d538807896d976c57c2d2f362508dad2a6f9",
+    "bytes": 4354
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/observations.jsonl.gz",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/observations.jsonl",
+    "sha256": "3fb0e1aaca49f11c5cf30870bf4c2fb9b69cf138f36c1dcacb69db0069e83abc",
+    "bytes": 133305383,
+    "original_uncompressed_path": "results/fault-evidence-v3/crp-partition-20261126-01/partition/observations.jsonl",
+    "storage_path": "results/fault-evidence-v3/crp-partition-20261126-01/partition/observations.jsonl.gz",
+    "storage_format": "gzip",
+    "storage_sha256": "3f94f7013ad1bc725a243d1df9c9ef77e3ccd3c1969d491a08211ee38d25c397",
+    "storage_bytes": 11861635
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-001.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/original-001.json",
+    "sha256": "87ea947ca9c2eb26de86593943770c0aaf09f4ce5fd21b0fe5abab4988df70e3",
+    "bytes": 290
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-003.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/original-003.json",
+    "sha256": "3bc2ca01ce9e79f1dec8c08e5c8a1f11acc06295311d8ccf0f6e433deab837aa",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-006.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/original-006.json",
+    "sha256": "0b627e500378ab9cb4bf7ca285f5f43032b7881cd623b636c5af3f345d5a79c8",
+    "bytes": 644
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-propagation-policy.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/original-propagation-policy.json",
+    "sha256": "f33ede7312d279f7194d959dd0f8358882d27b9e14b5b162a625d4842c736ce3",
+    "bytes": 1534
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-target-deployment.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/original-target-deployment.json",
+    "sha256": "03d6194913527012d022a8248139d15bcb2d72c87850ccddaa442e8e63b74b6f",
+    "bytes": 573
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/prometheus.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/prometheus.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/requests.jsonl",
+    "sha256": "48adf0cd5b2345148f6485441b4d266555b69890ad487774e5b8d1c178cf4416",
+    "bytes": 67637
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/running-identities.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/running-identities.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/partition/summary.json",
+    "sha256": "f008b1f41611bbed40168744d43fad2341d12ff5e145f203a9fb2e73fd029ec1",
+    "bytes": 775
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/plan.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/plan.json",
+    "sha256": "9a2080f772ed0112539a8398bc1c4efe535818577175e23f339da2ab28423ff2",
+    "bytes": 1248
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-partition-20261126-01/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-partition-20261126-01/summary.json",
+    "sha256": "c5e30fdf2372d31f1cfbb606027a9236cd938e4a1e3df187e66b91fabff31072",
+    "bytes": 889
+  },
+  {
+    "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/capacity-final-recovery-20261125/events.jsonl",
+    "sha256": "8acf989bce066ead3087febbf54b7c39f6a5c90db6ef35aa6eb778378d141886",
+    "bytes": 91
+  },
+  {
+    "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/journal.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/capacity-final-recovery-20261125/journal.json",
+    "sha256": "ad4af9f4a241e77a229ae9a273100132a566bfafff7b3c6016dede8a397dca04",
+    "bytes": 3748
+  },
+  {
+    "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/observations.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/capacity-final-recovery-20261125/observations.jsonl",
+    "sha256": "b2b95cd503cd179d769ad42ee42763fb0790db11ef374dfa97b9b124bc69353f",
+    "bytes": 513749
+  },
+  {
+    "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/restoration-summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/capacity-final-recovery-20261125/restoration-summary.json",
+    "sha256": "6949a3a8044eaf949506e1fa8d3f0bf22f5efcfe83c258635f296dd883d72329",
+    "bytes": 323
+  },
+  {
+    "destination": "results/fault-evidence-v3/gateway-refresh-20261126/gateway-before.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/gateway-refresh-20261126/gateway-before.json",
+    "sha256": "c9f21c68188aea9e93a6c7b3a62539398a2a3046ea9ac12788a20b539bbfb482",
+    "bytes": 2027
+  },
+  {
+    "destination": "results/fault-evidence-v3/gateway-refresh-20261126/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/gateway-refresh-20261126/summary.json",
+    "sha256": "6c1b229e952e3f8961147437a41992be164bd741c4452dd3268f3701f0259aeb",
+    "bytes": 263
+  },
+  {
+    "destination": "results/fault-evidence-v3/completion-index-20261126.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/completion-index-20261126.json",
+    "sha256": "f9eeff07804d275e69efae9a2ae80af44b7205c8adae61667795c662c0fbcf92",
+    "bytes": 3652
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-01/restart/summary.json",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-01/restart/summary.json",
+    "sha256": "a172fa5f46f786884ca22b4b5b64d579759791346e147e5229911e25d824df84",
+    "bytes": 771
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-01/restart/requests.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-01/restart/requests.jsonl",
+    "sha256": "c0b869a36f24e6ed83cee32edccf565afabc1487dd4f5757588d7531ece86979",
+    "bytes": 74976
+  },
+  {
+    "destination": "results/fault-evidence-v3/crp-restart-20261126-01/restart/events.jsonl",
+    "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+    "source_archive": "results/revision-evidence-20261126/evidence.tar.gz",
+    "source_member": "results/revision-campaign/crp-restart-20261126-01/restart/events.jsonl",
+    "sha256": "e7c03a2830424207e5219624d43dcb5ec05345fe3c155a777aafa7ae458266e5",
+    "bytes": 2392
+  }
+]

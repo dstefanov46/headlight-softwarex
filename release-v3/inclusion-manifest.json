@@ -1,0 +1,1101 @@
+{
+  "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+  "base_commit": "50530497279d31afed3a72e770fbcd10bc43ea29",
+  "entries": [
+    {
+      "destination": "experiments/scripts/preflight_headlight_v2_vm.sh",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "experiments/scripts/preflight_headlight_v2_vm.sh",
+      "purpose": "CRP trial and testbed reproduction code",
+      "needed_by": "reproduction workflow"
+    },
+    {
+      "destination": "experiments/scripts/revision_crp_trials.py",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "experiments/scripts/revision_crp_trials.py",
+      "purpose": "CRP trial and testbed reproduction code",
+      "needed_by": "reproduction workflow"
+    },
+    {
+      "destination": "experiments/tests/test_revision_crp_trials.py",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "experiments/tests/test_revision_crp_trials.py",
+      "purpose": "CRP trial and testbed reproduction code",
+      "needed_by": "reproduction workflow"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/large-v2-policy/manifest.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/large-v2-policy/manifest.json",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/README.md",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/README.md",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/SHA256SUMS",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/SHA256SUMS",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-session-excerpts.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-session-excerpts.jsonl",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer-settings.txt",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer-settings.txt",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer.py",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/original-trainer.py",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/recovery-manifest.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/recovery-manifest.json",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verification.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verification.json",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verify_provenance.py",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/provenance/verify_provenance.py",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-accepted/training-report.json",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-boundary/training-report.json",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/synthetic-headlight-v2/training-v2-policy-final/training-report.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/synthetic-headlight-v2/training-v2-policy-final/training-report.json",
+      "purpose": "accepted model training provenance and predecessor reports",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/components.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/components.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/deployments.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/deployments.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/inventory.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/inventory.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/observations.jsonl.gz",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions",
+      "original_uncompressed_path": "results/fault-evidence-v3/crp-retry-20261125-04/normal/observations.jsonl",
+      "original_sha256": "6b5916e3bacaa0dd6181be4c8c7ebc51d2cc6f3c165e515cdbaea4138ad0cc8b",
+      "original_bytes": 73861211,
+      "storage_format": "gzip"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-001.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/original-001.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-003.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/original-003.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-004.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/original-004.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-propagation-policy.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/original-propagation-policy.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/original-target-deployment.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/original-target-deployment.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/prometheus.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/prometheus.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/running-identities.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/running-identities.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/normal/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/normal/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/plan.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/plan.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/components.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/components.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/deployments.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/deployments.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/inventory.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/inventory.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/observations.jsonl.gz",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions",
+      "original_uncompressed_path": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/observations.jsonl",
+      "original_sha256": "9fd35e4c4d0d974ebcd4dee067244700e24b07b32720046eb5573122c6bdcd97",
+      "original_bytes": 55295452,
+      "storage_format": "gzip"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-001.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/original-001.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-003.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/original-003.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-004.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/original-004.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-propagation-policy.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/original-propagation-policy.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-status.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/original-status.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/original-target-deployment.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/original-target-deployment.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/prometheus.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/prometheus.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/running-identities.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/running-identities.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/stale-status/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/stale-status/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-retry-20261125-04/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-retry-20261125-04/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/binding-before-cleanup-repair.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/binding-before-cleanup-repair.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/components.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/components.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/deployments.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/deployments.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/inventory.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/inventory.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl.gz",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions",
+      "original_uncompressed_path": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/observations.jsonl",
+      "original_sha256": "b062d6d13858362a8e1fcdc8544580dc72c258a085e835d3b293d8df08031dc4",
+      "original_bytes": 104670937,
+      "storage_format": "gzip"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-001.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-001.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-003.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-003.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-005.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-005.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-propagation-policy.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-propagation-policy.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-target-deployment.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/original-target-deployment.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/prometheus.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/prometheus.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota-delete-options.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota-delete-options.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/quota.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/running-identities.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/running-identities.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/plan.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/plan.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/insufficient-capacity.log",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity.log",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/progress.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/progress.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/plan.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/plan.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/components.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/components.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/deployments.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/deployments.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/injected-status-receipt.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/injected-status-receipt.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/inventory.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/inventory.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl.gz",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions",
+      "original_uncompressed_path": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/observations.jsonl",
+      "original_sha256": "e957e6880265c948235f5c18da7a5970555a280169d7bd73bfad8bff087071e6",
+      "original_bytes": 71899367,
+      "storage_format": "gzip"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-001.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-001.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-003.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-003.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-004.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-004.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-propagation-policy.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-propagation-policy.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-status.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-status.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/original-target-deployment.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/original-target-deployment.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/prometheus.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/prometheus.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/running-identities.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/running-identities.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/stale-status/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/remaining-crp-20261125-02/stale-status.log",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/remaining-crp-20261125-02/stale-status.log",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/plan.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/plan.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/components.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/components.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/deployments.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/deployments.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/inventory.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/inventory.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/observations.jsonl.gz",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions",
+      "original_uncompressed_path": "results/fault-evidence-v3/crp-restart-20261126-02/restart/observations.jsonl",
+      "original_sha256": "d80e42c0689a01c178e2fead1b6a1180df3c71a662707f85eeb2f16f998f22f0",
+      "original_bytes": 109323500,
+      "storage_format": "gzip"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-001.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/original-001.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-003.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/original-003.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-004.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/original-004.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-005.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/original-005.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-propagation-policy.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/original-propagation-policy.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/original-target-deployment.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/original-target-deployment.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/prometheus.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/prometheus.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/running-identities.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/running-identities.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/restart/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/restart/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-02/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-02/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/components.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/components.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/deployments.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/deployments.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/inventory.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/inventory.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/observations.jsonl.gz",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions",
+      "original_uncompressed_path": "results/fault-evidence-v3/crp-partition-20261126-01/partition/observations.jsonl",
+      "original_sha256": "3fb0e1aaca49f11c5cf30870bf4c2fb9b69cf138f36c1dcacb69db0069e83abc",
+      "original_bytes": 133305383,
+      "storage_format": "gzip"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-001.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/original-001.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-003.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/original-003.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-006.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/original-006.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-propagation-policy.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/original-propagation-policy.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/original-target-deployment.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/original-target-deployment.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/prometheus.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/prometheus.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/running-identities.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/running-identities.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/partition/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/partition/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/plan.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/plan.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-partition-20261126-01/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-partition-20261126-01/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/capacity-final-recovery-20261125/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/journal.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/capacity-final-recovery-20261125/journal.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/observations.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/capacity-final-recovery-20261125/observations.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/capacity-final-recovery-20261125/restoration-summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/capacity-final-recovery-20261125/restoration-summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/gateway-refresh-20261126/gateway-before.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/gateway-refresh-20261126/gateway-before.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/gateway-refresh-20261126/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/gateway-refresh-20261126/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/completion-index-20261126.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/completion-index-20261126.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-01/restart/summary.json",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-01/restart/summary.json",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-01/restart/requests.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-01/restart/requests.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "results/fault-evidence-v3/crp-restart-20261126-01/restart/events.jsonl",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "results/revision-evidence-20261126/evidence.tar.gz!results/revision-campaign/crp-restart-20261126-01/restart/events.jsonl",
+      "purpose": "original CRP trial, retry, injection, observation, or restoration record",
+      "needed_by": "five cited CRP transitions"
+    },
+    {
+      "destination": "VERSION",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "VERSION",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "README.md",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "README.md",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "CITATION.cff",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "CITATION.cff",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": ".zenodo.json",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": ".zenodo.json",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "docs/reproduction.md",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "docs/reproduction.md",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "docs/release.md",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "docs/release.md",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "results/fault-evidence-v3/README.md",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "results/fault-evidence-v3/README.md",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "results/fault-evidence-v3/SHA256SUMS",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "results/fault-evidence-v3/SHA256SUMS",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "results/fault-evidence-v3/source-map.json",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "results/fault-evidence-v3/source-map.json",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "release-v3/inclusion-manifest.json",
+      "source_commit": "release-authored from v2.0.0 and fixed source",
+      "source_path": "release-v3/inclusion-manifest.json",
+      "purpose": "v3 release metadata, evidence index or manifest",
+      "needed_by": "release identification and audit"
+    },
+    {
+      "destination": "experiments/scripts/preflight_capture.py",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "experiments/scripts/preflight_capture.py",
+      "purpose": "CRP fault reproduction dependency and test",
+      "needed_by": "reproduction workflow"
+    },
+    {
+      "destination": "experiments/tests/test_preflight_capture.py",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "experiments/tests/test_preflight_capture.py",
+      "purpose": "CRP fault reproduction dependency and test",
+      "needed_by": "reproduction workflow"
+    },
+    {
+      "destination": "experiments/tests/test_preflight_capture_shell.sh",
+      "source_commit": "a95a321ea7199c34f18334733919f87221abedbb",
+      "source_path": "experiments/tests/test_preflight_capture_shell.sh",
+      "purpose": "CRP fault reproduction dependency and test",
+      "needed_by": "reproduction workflow"
+    },
+    {
+      "destination": "release-v3/training-source-map.json",
+      "source_commit": "release-authored from fixed source",
+      "source_path": "training Git blobs",
+      "purpose": "training provenance SHA-256 and source mapping",
+      "needed_by": "manuscript training claim"
+    },
+    {
+      "destination": "experiments/validate_softwarex_evaluation.py",
+      "source_commit": "release-authored from v2.0.0",
+      "source_path": "experiments/validate_softwarex_evaluation.py",
+      "purpose": "validate preserved v2 archive under v3 release and allow supporting evidence documentation",
+      "needed_by": "release validation"
+    },
+    {
+      "destination": "scripts/check_docs.py",
+      "source_commit": "release-authored from v2.0.0",
+      "source_path": "scripts/check_docs.py",
+      "purpose": "validate preserved v2 archive under v3 release and allow supporting evidence documentation",
+      "needed_by": "release validation"
+    },
+    {
+      "destination": "experiments/tests/test_softwarex_evaluation.py",
+      "source_commit": "release-authored from v2.0.0",
+      "source_path": "experiments/tests/test_softwarex_evaluation.py",
+      "purpose": "give evaluation fixtures their original archive version and test missing or incorrect identities",
+      "needed_by": "release validation"
+    },
+    {
+      "destination": "docs/experiments.md",
+      "source_commit": "release-authored from v2.0.0",
+      "source_path": "docs/experiments.md",
+      "purpose": "use validation commands that preserve archived reports",
+      "needed_by": "reproduction workflow"
+    }
+  ]
+}

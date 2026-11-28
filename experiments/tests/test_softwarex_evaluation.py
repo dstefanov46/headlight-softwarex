@@ -21,7 +21,20 @@ class SoftwareXEvaluationTests(unittest.TestCase):
                         writer.writeheader()
                         writer.writerow(dict(controller=controller, workload=workload, seed=seed, technical_validity="valid", performance_outcome="measured", p95_latency_ms=150, sla_violation_rate=0.001, pod_seconds=50000))
                     runs.append(dict(controller=controller, workload=workload, seed=seed, technical_validity="valid", performance_outcome="measured", artifacts={"summary": dict(path=path.name, sha256=hashlib.sha256(path.read_bytes()).hexdigest(), size_bytes=path.stat().st_size)}))
-        return {"runs": runs}
+        return {"software_version": "2.0.0", "runs": runs}
+
+    def test_rejects_missing_or_incorrect_archive_version(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for version in (None, "3.0.0"):
+                with self.subTest(version=version):
+                    index = self.fixture(root)
+                    if version is None:
+                        del index["software_version"]
+                    else:
+                        index["software_version"] = version
+                    with self.assertRaisesRegex(ValueError, "original 2.0.0 archive"):
+                        validate_evaluation(index, root)
 
     def test_accepts_the_complete_valid_matrix(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -29,6 +42,7 @@ class SoftwareXEvaluationTests(unittest.TestCase):
             result = validate_evaluation(self.fixture(root), root)
             self.assertEqual(result["validation_status"], "validated")
             self.assertEqual(result["validated_run_count"], 60)
+            self.assertEqual(result["archive_software_version"], "2.0.0")
             self.assertEqual(len(result["aggregates"]), 12)
 
     def test_rejects_missing_and_duplicate_cells(self):

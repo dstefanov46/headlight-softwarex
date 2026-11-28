@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "name": "actions-handler",
+    "namespace": "actions-handler-system",
+    "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c",
+    "resourceVersion": "81996",
+    "generation": 9
+  },
+  "resource": "statefulset",
+  "changed_field": "/spec/replicas",
+  "original_value": 1
+}

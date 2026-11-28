@@ -1,0 +1,84 @@
+{
+  "execution_status": "all planned workload jobs and CRP scenarios executed",
+  "full_collection_qualification": "incomplete; retained resource and predictive-observation gaps",
+  "trials": {
+    "normal": {
+      "source": "results/revision-campaign/crp-retry-20261125-04/normal/summary.json",
+      "sha256": "856f95a36393b8b0c74bd6f65020d39c1dad1205e7ad7e879f6760cb06911f34",
+      "status": "complete",
+      "outcome": "converged",
+      "injection_verified": true,
+      "minimum_available": 10,
+      "sampled_seconds_below_10": 0,
+      "client_requests": 324,
+      "client_failures": 0,
+      "restoration_errors": []
+    },
+    "stale-status": {
+      "source": "results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/summary.json",
+      "sha256": "2893b5e4751db14a63964f6ae4f0ca1e54eb50c548e5b4976b717ff957f332ec",
+      "status": "complete",
+      "outcome": "converged",
+      "injection_verified": true,
+      "minimum_available": 7,
+      "sampled_seconds_below_10": 162.88249039649963,
+      "client_requests": 332,
+      "client_failures": 0,
+      "restoration_errors": []
+    },
+    "insufficient-capacity": {
+      "source": "results/revision-campaign/remaining-crp-20261125-02/insufficient-capacity/insufficient-capacity/summary.json",
+      "sha256": "6b18b1d3e1e3009bf7a61ccbd83aa7121a5bf618fb9db0f8bc6739edcd4b2fa6",
+      "status": "restoration-unconfirmed",
+      "outcome": "converged",
+      "injection_verified": true,
+      "minimum_available": 10,
+      "sampled_seconds_below_10": 0,
+      "client_requests": 428,
+      "client_failures": 0,
+      "restoration_errors": [
+        "original-state-recovery-timeout"
+      ],
+      "recovery_receipt": "results/revision-campaign/capacity-final-recovery-20261125/restoration-summary.json",
+      "note": "Original restoration timed out; separate explicit recovery completed after binding suspension repair. Original trial result preserved."
+    },
+    "restart": {
+      "source": "results/revision-campaign/crp-restart-20261126-02/restart/summary.json",
+      "sha256": "cd857dcc6702c744e761692dee97fd437cfa41ff60b4ecad4860c48ddf549e03",
+      "status": "complete",
+      "outcome": "converged",
+      "injection_verified": true,
+      "minimum_available": 10,
+      "sampled_seconds_below_10": 0,
+      "client_requests": 258,
+      "client_failures": 0,
+      "restoration_errors": []
+    },
+    "partition": {
+      "source": "results/revision-campaign/crp-partition-20261126-01/partition/summary.json",
+      "sha256": "f008b1f41611bbed40168744d43fad2341d12ff5e145f203a9fb2e73fd029ec1",
+      "status": "complete",
+      "outcome": "converged",
+      "injection_verified": true,
+      "minimum_available": 10,
+      "sampled_seconds_below_10": 0,
+      "client_requests": 286,
+      "client_failures": 0,
+      "restoration_errors": []
+    }
+  },
+  "measured_pair": {
+    "path": "results/revision-campaign/readiness-retry-20261125-05/measured-pair",
+    "workload_jobs": "both completed",
+    "limitation": "Component resource coverage incomplete; pair automated receipt preserves HPA cleanup lookup error; separate read-only cleanup recheck passed."
+  },
+  "excluded_restart_attempt": {
+    "path": "results/revision-campaign/crp-restart-20261126-01",
+    "reason": "Gateway pointed at old node IPs; all probes failed from baseline. Retained; replaced by attempt 02 after gateway repair."
+  },
+  "remaining_work": [
+    "Review resource gaps before claiming complete overhead evaluation.",
+    "Consolidate manuscript evidence with sampled-availability limitations.",
+    "Review and commit accumulated harness fixes when requested."
+  ]
+}

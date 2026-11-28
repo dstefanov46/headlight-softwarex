@@ -20,8 +20,8 @@ SEEDS = tuple(range(101, 106))
 
 
 def validate_evaluation(index: dict, root: Path = ROOT) -> dict:
-    if index.get("software_version", SOFTWARE_VERSION) != SOFTWARE_VERSION:
-        raise ValueError("evaluation index software version differs from VERSION")
+    if index.get("software_version") != "2.0.0":
+        raise ValueError("selected evaluation index must identify its original 2.0.0 archive")
     runs = index["runs"]
     expected = Counter(itertools.product(CONTROLLERS, WORKLOADS, SEEDS))
     actual = Counter((run["controller"], run["workload"], int(run["seed"])) for run in runs)
@@ -75,7 +75,7 @@ def validate_evaluation(index: dict, root: Path = ROOT) -> dict:
             name: {"mean": statistics.mean(row[name] for row in rows), "sample_sd": statistics.stdev(row[name] for row in rows)}
             for name in ("p95_latency_ms", "sla_violation_rate", "pod_seconds")
         }})
-    return {"schema_version": "headlight.softwarex-evaluation-validation/v1", "software_version": SOFTWARE_VERSION, "validation_status": "validated", "validated_run_count": len(runs), "verified_artifact_count": len(verified), "controllers": list(CONTROLLERS), "workloads": list(WORKLOADS), "seeds": list(SEEDS), "aggregates": aggregates}
+    return {"schema_version": "headlight.softwarex-evaluation-validation/v1", "software_version": SOFTWARE_VERSION, "archive_software_version": index["software_version"], "validation_status": "validated", "validated_run_count": len(runs), "verified_artifact_count": len(verified), "controllers": list(CONTROLLERS), "workloads": list(WORKLOADS), "seeds": list(SEEDS), "aggregates": aggregates}
 
 
 def main() -> int:

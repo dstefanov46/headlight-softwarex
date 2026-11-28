@@ -1,0 +1,15 @@
+{"timestamp": 1795646049.5024824, "event": "mutation", "resource": "statefulset", "name": "actions-handler", "pointer": "/spec/replicas"}
+{"timestamp": 1795646051.8098693, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 0, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": []}
+{"timestamp": 1795646052.5746045, "event": "writers-isolated", "ai_components": 1}
+{"timestamp": 1795646054.1273828, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795646230.5539818, "event": "baseline-verified", "available": 10, "placements": [5, 5]}
+{"timestamp": 1795646230.872584, "event": "quota-installed", "pod_limit": 24, "confound": "namespace-wide pod admission cap, not node resource exhaustion"}
+{"timestamp": 1795646231.0749688, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795646232.209093, "event": "quota-admission-denial-observed"}
+{"timestamp": 1795646263.7664251, "event": "restored", "kind": "quota", "name": "crp-a97b64f97dc3"}
+{"timestamp": 1795646263.7665615, "event": "fault-recovered"}
+{"timestamp": 1795646447.8293424, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795646448.2449138, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795646749.0512917, "event": "restoration-unconfirmed", "kind": "settlement", "reason": "original-state-recovery-timeout"}
+{"timestamp": 1795646751.5929163, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 1, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": ["4e866940-4ee1-472e-954a-29dbca50f4c7"]}
+{"timestamp": 1795646751.5974615, "event": "restored", "kind": "patch", "name": "actions-handler"}

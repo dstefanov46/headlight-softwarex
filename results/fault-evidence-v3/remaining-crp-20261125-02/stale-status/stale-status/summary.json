@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "scenario": "stale-status",
+  "outcome": "converged",
+  "injection_verified": true,
+  "error": null,
+  "restoration_errors": [],
+  "fault_started_at": 1795645703.3990417,
+  "fault_recovered_at": 1795645733.78931,
+  "minimum_available": 7,
+  "sampled_seconds_below_10": 162.88249039649963,
+  "sampling_limit": "left-hold estimate from sequential member API reads; sub-interval dips unobserved",
+  "client_requests": 332,
+  "client_failures": 0,
+  "interpretation": "A measured stall or availability loss is valid evidence, not a failed injection. Synthetic faults have recorded confounds.",
+  "restore_command": "python experiments/scripts/revision_crp_trials.py --execute --restore-from results/revision-campaign/remaining-crp-20261125-02/stale-status/stale-status/journal.json"
+}

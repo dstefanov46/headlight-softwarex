@@ -14,6 +14,8 @@ VALIDATION_ARTIFACTS_PATH = "results/controller-archive/README.md"
 # These selected reports are intentionally committed and indexed from results/README.md.
 CURATED_RESULT_DOCS = {
     "results/controller-archive/README.md",
+    "results/fault-evidence-v3/README.md",
+    "results/synthetic-headlight-v2/training-v2-policy-accepted/README.md",
     "results/headlight-v2-live/seed101-103-aggregate-20261005/all-metrics.md",
     "results/headlight-v2-live/seed101-103-aggregate-20261005/report.md",
 }

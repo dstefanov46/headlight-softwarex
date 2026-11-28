@@ -1,0 +1,17 @@
+{"timestamp": 1795682213.722138, "event": "mutation", "resource": "statefulset", "name": "actions-handler", "pointer": "/spec/replicas"}
+{"timestamp": 1795682216.0489964, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 0, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": []}
+{"timestamp": 1795682216.9272695, "event": "writers-isolated", "ai_components": 1}
+{"timestamp": 1795682221.5206404, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795682397.6256187, "event": "baseline-verified", "available": 10, "placements": [5, 5]}
+{"timestamp": 1795682397.8552864, "event": "mutation", "resource": "controlledreplicapropagations.policy.nephele-project.eu", "name": "ts-auth", "pointer": "/spec"}
+{"timestamp": 1795682400.108501, "event": "mutation", "resource": "deployment", "name": "crp-controller-manager", "pointer": "/spec/replicas"}
+{"timestamp": 1795682402.436427, "event": "controller-settled", "context": "karmada-host", "resource": "deployment", "name": "crp-controller-manager", "replicas": 0, "uid": "33ede152-d6e3-4d47-9e25-6450f19023d9", "pod_uids": []}
+{"timestamp": 1795682406.5895452, "event": "crp-stopped-during-transition"}
+{"timestamp": 1795682455.3519137, "event": "controller-settled", "context": "karmada-host", "resource": "deployment", "name": "crp-controller-manager", "replicas": 1, "uid": "33ede152-d6e3-4d47-9e25-6450f19023d9", "pod_uids": ["1a95372b-ea64-43d7-a31f-368729186e23"]}
+{"timestamp": 1795682455.3554854, "event": "restored", "kind": "patch", "name": "crp-controller-manager"}
+{"timestamp": 1795682455.3557355, "event": "fault-recovered"}
+{"timestamp": 1795682574.1671703, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795682574.5752084, "event": "restored", "kind": "patch", "name": "ts-auth"}
+{"timestamp": 1795682750.769652, "event": "restored", "kind": "settlement", "name": null}
+{"timestamp": 1795682753.4466786, "event": "controller-settled", "context": "karmada-host", "resource": "statefulset", "name": "actions-handler", "replicas": 1, "uid": "d82f07d2-779e-4d7c-a11a-342c4be9060c", "pod_uids": ["d7b5cfa2-57ec-4f58-8f54-d8e6cfe4a9ff"]}
+{"timestamp": 1795682753.4497864, "event": "restored", "kind": "patch", "name": "actions-handler"}

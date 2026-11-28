@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "name": "ts-auth",
+    "namespace": "trainticket",
+    "uid": "660b3b55-ab5e-4c54-bb22-4e9eb73eb5ab",
+    "resourceVersion": "142875",
+    "generation": 21
+  },
+  "resource": "controlledreplicapropagations.policy.nephele-project.eu",
+  "changed_field": "/spec",
+  "original_value": {
+    "placements": [
+      {
+        "clusterName": "cluster2",
+        "replicas": 1
+      },
+      {
+        "clusterName": "cluster3",
+        "replicas": 2
+      }
+    ],
+    "strategy": {
+      "maxUnavailable": 0
+    },
+    "targetRef": {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "name": "ts-auth"
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Headlight: Predictive multi-cluster autoscaling and controlled replica propagation",
+  "title": "Headlight: dependency-aware predictive orchestration for Kubernetes multi-cluster federations",
   "upload_type": "software",
   "description": "SoftwareX validation snapshot for Headlight.",
   "license": "Apache-2.0",
@@ -8,7 +8,7 @@
       "name": "Stefanov, Dimitar"
     },
     {
-      "name": "Branko Jurič, Matjaž"
+      "name": "Jurič, Matjaž Branko"
     }
   ],
   "keywords": [
@@ -17,5 +17,5 @@
     "autoscaling",
     "controlled replica propagation"
   ],
-  "version": "2.0.0"
+  "version": "3.0.0"
 }

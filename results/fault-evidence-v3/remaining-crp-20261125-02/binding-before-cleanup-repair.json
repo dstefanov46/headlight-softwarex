@@ -1,0 +1,157 @@
+{
+    "apiVersion": "work.karmada.io/v1alpha2",
+    "kind": "ResourceBinding",
+    "metadata": {
+        "annotations": {
+            "policy.karmada.io/applied-placement": "{\"clusterTolerations\":[{\"key\":\"cluster.karmada.io/not-ready\",\"operator\":\"Exists\",\"effect\":\"NoExecute\",\"tolerationSeconds\":300},{\"key\":\"cluster.karmada.io/unreachable\",\"operator\":\"Exists\",\"effect\":\"NoExecute\",\"tolerationSeconds\":300}],\"replicaScheduling\":{\"replicaSchedulingType\":\"Divided\",\"replicaDivisionPreference\":\"Weighted\",\"weightPreference\":{\"staticWeightList\":[{\"targetCluster\":{\"clusterNames\":[\"cluster2\"]},\"weight\":1},{\"targetCluster\":{\"clusterNames\":[\"cluster3\"]},\"weight\":2}]}}}",
+            "propagationpolicy.karmada.io/name": "crp-owned-ts-auth",
+            "propagationpolicy.karmada.io/namespace": "trainticket"
+        },
+        "creationTimestamp": "2026-11-25T21:48:50Z",
+        "finalizers": [
+            "karmada.io/binding-controller"
+        ],
+        "generation": 170,
+        "labels": {
+            "propagationpolicy.karmada.io/permanent-id": "712bcd1d-8cd0-435e-b4c4-2be2578a375a",
+            "resourcebinding.karmada.io/permanent-id": "2a2165be-c762-4541-8de3-04124ad966d5"
+        },
+        "name": "ts-auth-deployment",
+        "namespace": "trainticket",
+        "ownerReferences": [
+            {
+                "apiVersion": "apps/v1",
+                "blockOwnerDeletion": true,
+                "controller": true,
+                "kind": "Deployment",
+                "name": "ts-auth",
+                "uid": "043a40a2-eaf4-4611-b99e-dbea5b7aa4e1"
+            }
+        ],
+        "resourceVersion": "144786",
+        "uid": "427e048d-8926-47fb-b7e9-2758d5285cd7"
+    },
+    "spec": {
+        "clusters": [
+            {
+                "name": "cluster3",
+                "replicas": 2
+            },
+            {
+                "name": "cluster2",
+                "replicas": 1
+            }
+        ],
+        "conflictResolution": "Overwrite",
+        "placement": {
+            "clusterTolerations": [
+                {
+                    "effect": "NoExecute",
+                    "key": "cluster.karmada.io/not-ready",
+                    "operator": "Exists",
+                    "tolerationSeconds": 300
+                },
+                {
+                    "effect": "NoExecute",
+                    "key": "cluster.karmada.io/unreachable",
+                    "operator": "Exists",
+                    "tolerationSeconds": 300
+                }
+            ],
+            "replicaScheduling": {
+                "replicaDivisionPreference": "Weighted",
+                "replicaSchedulingType": "Divided",
+                "weightPreference": {
+                    "staticWeightList": [
+                        {
+                            "targetCluster": {
+                                "clusterNames": [
+                                    "cluster2"
+                                ]
+                            },
+                            "weight": 1
+                        },
+                        {
+                            "targetCluster": {
+                                "clusterNames": [
+                                    "cluster3"
+                                ]
+                            },
+                            "weight": 2
+                        }
+                    ]
+                }
+            }
+        },
+        "replicaRequirements": {
+            "resourceRequest": {
+                "cpu": "50m",
+                "ephemeral-storage": "128Mi",
+                "memory": "128Mi"
+            }
+        },
+        "replicas": 3,
+        "resource": {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "name": "ts-auth",
+            "namespace": "trainticket",
+            "resourceVersion": "144452",
+            "uid": "043a40a2-eaf4-4611-b99e-dbea5b7aa4e1"
+        },
+        "schedulerName": "default-scheduler",
+        "suspension": {
+            "dispatching": true
+        }
+    },
+    "status": {
+        "aggregatedStatus": [
+            {
+                "applied": true,
+                "clusterName": "cluster2",
+                "health": "Healthy",
+                "status": {
+                    "availableReplicas": 4,
+                    "generation": 41,
+                    "observedGeneration": 41,
+                    "readyReplicas": 4,
+                    "replicas": 4,
+                    "resourceTemplateGeneration": 29,
+                    "updatedReplicas": 4
+                }
+            },
+            {
+                "applied": true,
+                "clusterName": "cluster3",
+                "health": "Healthy",
+                "status": {
+                    "availableReplicas": 9,
+                    "generation": 44,
+                    "observedGeneration": 44,
+                    "readyReplicas": 9,
+                    "replicas": 9,
+                    "resourceTemplateGeneration": 29,
+                    "updatedReplicas": 9
+                }
+            }
+        ],
+        "conditions": [
+            {
+                "lastTransitionTime": "2026-11-25T21:48:50Z",
+                "message": "Binding has been scheduled successfully.",
+                "reason": "Success",
+                "status": "True",
+                "type": "Scheduled"
+            },
+            {
+                "lastTransitionTime": "2026-11-25T22:34:03Z",
+                "message": "All works have been successfully applied",
+                "reason": "FullyAppliedSuccess",
+                "status": "True",
+                "type": "FullyApplied"
+            }
+        ],
+        "lastScheduledTime": "2026-11-25T22:43:35Z",
+        "schedulerObservedGeneration": 170
+    }
+}
